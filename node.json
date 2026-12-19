@@ -1,8 +1,1 @@
-{
-  "purpose": "全球部署節點測試",
-  "content": "SSO 公開動畫/背景素材副本（不含登入邏輯與任何機密）",
-  "assets": [
-    "assets/sso-scenery.svg"
-  ],
-  "prepared_at": "2026-12-19T14:09:23+08:00"
-}
+{"assets":["assets/sso-scenery.svg"]}

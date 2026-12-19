@@ -1,22 +1,16 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>全球部署節點測試</title>
+<meta name="robots" content="noindex,nofollow">
+<title></title>
 <style>
-html,body{margin:0;height:100%;font-family:system-ui,sans-serif;background:#f3efe9;color:#1c1c1b}
+html,body{margin:0;height:100%;background:#f3efe9}
 .bg{position:fixed;inset:0;background:url("assets/sso-scenery.svg") center/cover no-repeat;opacity:0;transform:scale(1.04);transition:opacity 1.86s ease,transform 1.86s ease}
 .bg.ready{opacity:1;transform:scale(1)}
-main{position:relative;display:grid;place-items:center;height:100%}
-.card{background:rgba(255,255,255,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.6);border-radius:20px;padding:28px 34px;text-align:center}
 </style></head><body>
 <div class="bg" id="bg" aria-hidden="true"></div>
-<main><div class="card"><h1>全球部署節點測試</h1>
-<p>SSO 公開動畫／背景素材副本</p><p id="node">節點資訊載入中…</p></div></main>
 <script>
 var img=new Image();
 img.onload=function(){document.getElementById('bg').classList.add('ready')};
 img.src='assets/sso-scenery.svg';
-fetch('node.json').then(function(r){return r.json()}).then(function(d){
- document.getElementById('node').textContent=d.purpose+' · '+d.prepared_at;
-}).catch(function(){document.getElementById('node').textContent='node.json 讀取失敗'});
 </script></body></html>
